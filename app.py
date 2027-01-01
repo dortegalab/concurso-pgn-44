@@ -1,5 +1,5 @@
 from __future__ import annotations
-import hmac
+import hmac, json, uuid
 from pathlib import Path
 import random
 import os
@@ -46,8 +46,37 @@ def authenticate():
 
 
 authenticate()
-e.init_db()
+@st.cache_data
+def load_bank(raw):
+    return e.parse_csv(raw)
+
+questions = load_bank(Path(__file__).with_name("data").joinpath("banco44.csv").read_bytes())
+lookup = {q["id"]: q for q in questions}
+def result_row(run):
+    pairs = run["answers"]
+    items = [{"question":lookup[k], "answer":v,"is_correct":v==lookup[k]["correcta"]} for k,v in pairs]
+    right=sum(i["is_correct"] for i in items)
+    return {**run, "items":items, "total":len(items), "correct":right, "answered":sum(i["answer"] is not None for i in items), "score":round(100*right/len(items),1)}
+
+def validate_progress(raw):
+    if len(raw)>12_000_000:
+        raise ValueError()
+    d=json.loads(raw)
+    if d["format"]!="PGN44-personal-1" or type(d["runs"])!=list or len(d["runs"])>1000:
+        raise ValueError()
+    clean=[]
+    for x in d["runs"]:
+        if x["mode"] not in ("Diagnóstico","Simulacro","Práctica adaptativa","Repasar errores") or x["reason"] not in ("Tiempo agotado","Finalizado"):
+            raise ValueError()
+        if type(x["finished"]) not in (int,float) or not 0<x["finished"]<4102444800 or type(x["duration"])!=int or not 0<=x["duration"]<=31536000:
+            raise ValueError()
+        pairs=x["answers"]
+        if type(pairs)!=list or not 1<=len(pairs)<=len(lookup) or any(type(a)!=list or len(a)!=2 or a[0] not in lookup or a[1] not in [None,*"ABCD"] for a in pairs) or len(set(a[0] for a in pairs))!=len(pairs):
+            raise ValueError()
+        clean.append(dict(id=uuid.uuid4().hex,**{k:x[k] for k in ("finished","duration","reason","mode","answers")}))
+    return clean
 ss = st.session_state
+ss.setdefault("runs", [])
 ss.setdefault("quiz", None)
 ss.setdefault("last_result", None)
 ss.setdefault("page", "Inicio")
@@ -62,7 +91,11 @@ def complete(reason):
     quiz = ss.quiz
     if quiz["deadline"] and time.time() >= quiz["deadline"]:
         reason = "Tiempo agotado"
-    ss.last_result = e.finish(quiz, reason)
+    end=min(time.time(),quiz["deadline"] or time.time())
+    run=dict(id=quiz["id"],finished=end,duration=max(0,int(end-quiz["started"])),mode=quiz["mode"],reason=reason,answers=[[q["id"],quiz["answers"].get(q["id"])] for q in quiz["questions"]])
+    ss.runs.insert(0,run)
+    del ss.runs[1000:]
+    ss.last_result=result_row(run)
     ss.quiz = None
     ss.show_result = True
 
@@ -78,7 +111,7 @@ with st.sidebar:
     st.radio("Menú", ["Inicio", "Guía y fuentes", "Practicar", "Mi progreso", "Banco de preguntas", "Respaldos"],
              key="page", label_visibility="collapsed")
     st.divider()
-    st.caption("Sin API · Datos en SQLite")
+    st.caption("Progreso de esta sesión. Antes de recargar o cerrar, guarda tu archivo en Respaldos.")
     if ss.quiz:
         st.info("Tienes una práctica en curso. Puedes retomarla desde Practicar.")
 
@@ -113,13 +146,12 @@ def render_review(result):
                 st.error(f'Tu respuesta: {selected}')
                 letter = q["correcta"]
                 st.success(f'Respuesta correcta: {letter}. {q[f"opcion_{letter.lower()}"]}')
-            st.write(q["explicacion"])
+            st.markdown(q["explicacion"])
             st.caption(q["fuente"])
             st.divider()
 
 
-questions = e.bank()
-attempts = e.history()
+attempts = [result_row(r) for r in ss.runs]
 stats = e.mastery(attempts)
 errors = [q for q in questions if q["id"] in stats and not stats[q["id"]]["latest_correct"]]
 demo_count = sum(q["fuente"].startswith("Demostración original:") for q in questions)
@@ -133,21 +165,26 @@ if ss.page == "Inicio":
     c.metric("Pendientes de repaso", len(errors))
     st.divider()
     st.subheader("Diagnóstico por tema")
+    st.caption("300 ejercicios de práctica · 228 jurídicos e institucionales y 72 de análisis de gestión. Distribución didáctica sin ponderación oficial.")
     blocks = {}
     for q in questions:
         if q["id"].startswith("PGN44-"):
             blocks.setdefault(q["tema"], []).append(q)
     def diagnostic():
-        chosen = [q for group in blocks.values() for q in random.sample(group, 2)]
+        chosen=[]
+        for group in blocks.values():
+            first=random.choice(group)
+            rest=[q for q in group if q["subtema"]!=first["subtema"]] or [q for q in group if q!=first]
+            chosen.extend([first,random.choice(rest)])
         random.shuffle(chosen)
         ss.quiz = e.new_quiz(chosen, "Diagnóstico", 0)
         ss.show_result = False
         ss.page = "Practicar"
     if ss.quiz:
         st.button("Retomar ejercicio", type="primary", on_click=lambda: ss.update(page="Practicar"))
-    elif len(blocks)==6 and min(map(len,blocks.values()))>=2:
+    elif len(blocks)>0 and min(map(len,blocks.values()))>=2:
         st.write("Responde dos casos por tema, sin límite de tiempo. Al terminar podrás revisar las explicaciones y consultar cada norma.")
-        st.button("Iniciar diagnóstico de 12 casos", type="primary", on_click=diagnostic)
+        st.button(f"Iniciar diagnóstico de {2*len(blocks)} casos", type="primary", on_click=diagnostic)
     st.button("Configurar práctica", on_click=lambda: ss.update(page="Practicar",show_result=False))
     st.button("Ver guía y fuentes", on_click=lambda: ss.update(page="Guía y fuentes"))
     for topic, group in blocks.items():
@@ -181,7 +218,7 @@ elif ss.page == "Practicar":
         with b:
             clock()
         st.progress(len(quiz["answers"])/n, text=f'{len(quiz["answers"])} de {n} respondidas')
-        st.caption(f'{q["tema"]}  /  {q["subtema"]} · {q["dificultad"]}')
+        st.caption(q["tema"]+" · "+q["dificultad"])
         st.subheader(q["pregunta"])
         k = f'answer_{quiz["id"]}_{q["id"]}'
         def select_answer():
@@ -208,7 +245,7 @@ elif ss.page == "Practicar":
                 st.success("Respuesta correcta")
             else:
                 st.error("Respuesta correcta · "+q["correcta"])
-            st.write(q["explicacion"])
+            st.markdown(q["explicacion"])
             st.caption(q["fuente"])
         else:
             st.button("Borrar respuesta", on_click=clear, disabled=selected is None)
@@ -266,6 +303,7 @@ elif ss.page == "Practicar":
 
 elif ss.page == "Mi progreso":
     st.title("Mi progreso")
+    st.caption("Este historial es personal. Descárgalo en Respaldos antes de cerrar la sesión.")
     if not attempts:
         st.info("Completa un ejercicio para ver tus resultados y áreas de mejora.")
     else:
@@ -318,42 +356,24 @@ elif ss.page == "Banco de preguntas":
         st.info("No hay preguntas que coincidan con la búsqueda.")
     st.download_button("Exportar preguntas activas", e.csv_bytes(questions), "preguntas_pgn.csv", "text/csv")
     st.divider()
-    st.subheader("Importar preguntas")
-    st.caption("CSV UTF-8 con ID únicos, cuatro opciones, respuesta, dificultad, explicación y fuente verificable.")
-    st.download_button("Descargar plantilla CSV", e.csv_bytes([]), "plantilla_preguntas.csv", "text/csv")
-    uploaded = st.file_uploader("Selecciona el archivo CSV", type=["csv"])
-    if uploaded is not None:
-        try:
-            rows = e.parse_csv(uploaded.getvalue())
-            st.success(f"{len(rows)} preguntas válidas en formato. Verifica el contenido y las fuentes antes de importar.")
-            if st.button("Añadir al banco", type="primary"):
-                e.import_questions(rows); st.rerun()
-        except ValueError as exc:
-            st.error(str(exc))
-    if demo_count:
-        with st.expander("Retirar las preguntas de demostración"):
-            st.write("Se ocultan del banco activo. El historial de prácticas no se elimina.")
-            if st.button("Archivar demostraciones", disabled=ss.quiz is not None):
-                e.archive_demo(); st.rerun()
-
+    st.caption("El banco es de consulta pública. Para proponer correcciones, indica el ID de la pregunta y la fuente en GitHub.")
+    st.link_button("Ver repositorio", "https://github.com/dortegalab/concurso-pgn-44")
 elif ss.page == "Respaldos":
-    st.title("Respaldos")
-    st.write("Descarga una copia de tu banco, los resultados y las respuestas. En un alojamiento gratuito, el disco local puede reiniciarse.")
-    st.download_button("Descargar respaldo JSON", e.export_backup(), "respaldo_concurso_pgn.json",
-                       "application/json", type="primary")
-    st.divider()
-    st.subheader("Restaurar")
-    st.warning("Restaurar sustituye el banco y el historial actuales. Descarga un respaldo antes de continuar.")
-    file = st.file_uploader("Respaldo JSON generado por la aplicación", type="json")
-    if file:
+    st.title("Mi archivo de progreso")
+    st.write("Las respuestas solo se conservan en esta sesión. Si recargas o cierras la pestaña, puedes perderlas. Guarda los ejercicios finalizados para retomarlos otro día. Se conservan hasta 1.000 intentos recientes.")
+    st.download_button("Guardar mi progreso",json.dumps(dict(format="PGN44-personal-1",runs=ss.runs),ensure_ascii=False).encode(),"progreso_pgn44.json","application/json",type="primary")
+    st.subheader("Continuar desde un archivo")
+    st.caption("Solo archivos personales de la versión 3. El respaldo colectivo de la versión anterior no es compatible.")
+    up=st.file_uploader("Archivo personal JSON",type=["json"])
+    if up:
         try:
-            data = e.validate_backup(file.getvalue())
-            st.write(f'{len(data["questions"])} preguntas · {len(data["attempts"])} intentos')
-            confirm = st.checkbox("Confirmo que deseo sustituir mis datos actuales.")
-            if st.button("Restaurar respaldo", disabled=not confirm or ss.quiz is not None):
-                e.restore_backup(data)
-                ss.last_result = None
-                ss.show_result = False
-                st.rerun()
-        except ValueError as exc:
-            st.error(str(exc))
+            clean=validate_progress(up.getvalue())
+            st.write(f"{len(clean)} ejercicios finalizados")
+            confirmed=st.checkbox("Reemplazar mi historial de esta sesión",key="confirm_"+str(hash(up.getvalue())))
+            if st.button("Recuperar progreso",disabled=not confirmed or ss.quiz is not None):
+                ss.runs=clean
+                ss.last_result=None
+                ss.show_result=False
+                st.success("Historial actualizado. Abre Mi progreso.")
+        except (ValueError,KeyError,TypeError,RecursionError,OverflowError):
+            st.error("Archivo incompatible o dañado. El historial no cambió.")

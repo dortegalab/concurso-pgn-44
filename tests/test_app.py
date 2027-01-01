@@ -37,9 +37,14 @@ assert any(m.value=="2/10" and m.label=="Respondidas" for m in a.metric)
 for page in ("Mi progreso", "Banco de preguntas", "Respaldos", "Guía y fuentes", "Inicio"):
     a.radio(key="page").set_value(page).run()
     assert not a.exception, a.exception
+other=AppTest.from_file("app.py", default_timeout=15).run()
+assert not other.session_state["runs"] and len(a.session_state["runs"])==1
+assert other.metric[0].value=="300"
+other.radio(key="page").set_value("Banco de preguntas").run()
+assert not other.get("file_uploader")
 next(b for b in a.button if "Iniciar diagnóstico" in b.label).click().run()
 from collections import Counter
-assert list(Counter(q["tema"] for q in a.session_state["quiz"]["questions"]).values()) == [2]*6
+assert list(Counter(q["tema"] for q in a.session_state["quiz"]["questions"]).values()) == [2]*10
 next(b for b in a.button if b.label=="Finalizar ejercicio").click().run()
 assert not a.exception and len(a.dataframe)==1
 next(b for b in a.button if b.label=="Preparar otro ejercicio").click().run()
