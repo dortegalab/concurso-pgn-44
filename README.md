@@ -1,27 +1,32 @@
-# Concurso PGN 44 · versión pública 3
+# Escuela de preparación PGN 2026 · Edición 5
 
-Simulador independiente de estudio para el cargo de Asesor 1AS-19. No representa a la Procuraduría ni a la Universidad de Antioquia. No requiere API de IA.
+Práctica independiente para las convocatorias 44 y 142. El acceso público funciona sin API, cuentas ni base de datos externa. Las fichas orientan la preparación. El material no reproduce pruebas oficiales ni garantiza la cobertura de ejes individualizados.
 
-## Actualización desde la versión 2
+## Actualizar desde la versión 3 o 4
 
-1. Conserva una copia de los archivos anteriores del repositorio. No publiques bases SQLite ni respaldos de respuestas.
-2. Descomprime el ZIP. En la raíz del repositorio reemplaza app.py, Guia_44.md, README.md y las carpetas data y tests con sus rutas originales. El motor engine.py, requirements.txt, .gitignore y .streamlit/config.toml se conservan sin cambios. Si arrastras las carpetas, verifica especialmente que aparezca data/banco44.csv.
-3. Confirma el cambio. Cuando Streamlit recargue, verifica 300 preguntas, diagnóstico de 20 casos y el botón Guardar mi progreso. No se requiere crear secretos para el acceso público.
-4. Prueba una sesión en otra ventana privada. Los ejercicios de la primera no deberían aparecer en la segunda.
+1. Termina el ejercicio y descarga el JSON de progreso antes de actualizar. Conserva una copia local.
+2. Descomprime el ZIP. En tu repositorio de GitHub abre Add file → Upload files. Arrastra el contenido extraído, incluidas las carpetas data y tests. El archivo app.py debe quedar directamente en la raíz. No subas el ZIP, tus archivos de respuestas o tus respaldos.
+3. Guarda los cambios en la rama conectada a Streamlit y conserva el punto de entrada app.py. Si el navegador omite .streamlit/config.toml y .gitignore, conserva los del repositorio. La aplicación funciona sin esos dos archivos.
+4. Cuando aparezca Edición 5, elige la 44. En Respaldos sube tu archivo personal guardado en la versión anterior. Revisa el número de ejercicios, confirma el reemplazo y pulsa Recuperar progreso. Verifica el resultado en Mi progreso.
 
-## Progreso individual
+El archivo de la 44 solo sirve para la 44. Guarda un archivo por convocatoria. Los datos de esta sesión se conservan al cambiar de cargo mientras la pestaña siga conectada. Recargar o cerrar puede borrar la sesión. El JSON conserva hasta mil ejercicios terminados de cada ruta y el CSV es de consulta. Usa la edición 5 para importar los respaldos generados con preguntas nuevas.
 
-La aplicación usa memoria de sesión de Streamlit. Al cerrar o recargar la pestaña puede perderse el progreso. Antes de salir, guarda el JSON personal en Respaldos. Cárgalo allí para continuar. Solo se guardan intentos terminados. El archivo contiene respuestas, fechas y duración. No lo subas a GitHub. Límite de importación de 12 MB y 1.000 intentos recientes. Para estudiar durante períodos largos conserva varias copias. La app recalcula los aciertos a partir del banco activo.
+## Qué incluye
 
-Esta interfaz no lee ni modifica la antigua base compartida y no admite restaurar respaldos colectivos. El motor mantiene sus funciones heredadas de SQLite para compatibilidad. Quien administra GitHub actualiza el contenido en data/banco44.csv. Conserva los identificadores si no cambió el significado de la pregunta y asigna otros nuevos si cambia la clave.
+Cada ruta cuenta con 15 módulos comunes, 12 temas de aplicación y un taller de competencias. Hay 708 enunciados distintos. Las dos rutas comparten 195, cada ruta suma 250 ejercicios propios del banco previo y añade siete situaciones en la 44 o seis en la 142. La 44 ofrece 452 preguntas y la 142 ofrece 451. Las actividades de Formación y los simulacros usan ese mismo banco.
 
-## Ejecución local con Python 3.12
+En data están los dos cuadernos, los contenidos, las preguntas y la revisión del banco anterior. El informe revision.csv cubre 650 registros. En 142 se recalcularon resultados, 228 se revisaron por familias de reglas y 280 se contrastaron por coherencia con los casos. Se conservaron los identificadores y las letras correctas anteriores. Se ajustaron redondeos, explicaciones y opciones de lectura crítica. En los registros de ese último tipo el historial reconstruye las opciones con el texto actualizado.
 
-    python -m pip install -r requirements.txt
-    python -m streamlit run app.py
+La revisión no equivale a un dictamen jurídico individual. Verifica las fuentes primarias y las novedades del concurso. Persisten variantes de ejercicios con estructuras parecidas. El modo Simulacro prioriza conjuntos diferentes de opciones y casos antes de repetir. Los talleres de cinco preguntas conservan el caso completo. La mezcla de temas y las competencias son ejercicios pedagógicos sin ponderación oficial.
 
-Para ejecutar las pruebas desde esta carpeta usa python -m unittest discover -s tests -v.
+## Prueba local con Python 3.12
 
-## Alcance
+Desde la carpeta raíz ejecuta
 
-30 casos originales revisados, 198 ejercicios de clasificación y aplicación construidos en 11 familias de 18 situaciones, y 72 variantes de cálculo en 6 familias. La repetición de opciones o estructuras permite contrastar hechos y reglas. La selección es pedagógica. Se recomienda revisión jurídica independiente de las claves antes de usar el material para evaluar a terceros. Consulta Guia_44.md.
+```
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python -m streamlit run app.py
+```
+
+Para actualizar los cuadernos de forma independiente, reemplaza los PDF dentro de data conservando sus nombres. Las lecturas interactivas están en formacion.json y lecciones.json. Si se configura APP_PASSWORD, la aplicación solicitará contraseña. No publiques secretos ni datos de aspirantes.

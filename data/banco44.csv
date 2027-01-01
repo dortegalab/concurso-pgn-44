@@ -1602,7 +1602,7 @@ PGN44-M229,Análisis de gestión,Cobertura,Intermedia,Para el programa de visita
 **C · Error de cálculo**. Mide contacto inicial, aunque falte completar la atención.
 
 **D · Correcta**. Divide las 47 atendidas por las 139 elegibles y multiplica por 100.",Ejercicio metodológico original · Datos simulados. Fórmula y operaciones en la explicación.
-PGN44-M230,Análisis de gestión,Promedio ponderado,Intermedia,"En visitas de inspección, la zona rural cumplió el 31 % de 100 acciones y la urbana el 62 % de 300. ¿Cuál fue el cumplimiento combinado?","38,8 %","46,5 %","62,0 %","54,2 %",D,"**A · Error de cálculo**. Invierte los tamaños de los grupos.
+PGN44-M230,Análisis de gestión,Promedio ponderado,Intermedia,"En visitas de inspección, la zona rural cumplió el 31 % de 100 acciones y la urbana el 62 % de 300. ¿Cuál fue el cumplimiento combinado?","38,75 %","46,50 %","62,00 %","54,25 %",D,"**A · Error de cálculo**. Invierte los tamaños de los grupos.
 
 **B · Error de cálculo**. Da igual peso a dos metas de distinto tamaño.
 
@@ -1644,7 +1644,7 @@ PGN44-M235,Análisis de gestión,Cobertura,Intermedia,Para el programa de jornad
 **C · Error de cálculo**. Mide contacto inicial, aunque falte completar la atención.
 
 **D · Error de cálculo**. Calcula la brecha pendiente en lugar de la cobertura.",Ejercicio metodológico original · Datos simulados. Fórmula y operaciones en la explicación.
-PGN44-M236,Análisis de gestión,Promedio ponderado,Intermedia,"En jornadas de orientación, la zona rural cumplió el 32 % de 100 acciones y la urbana el 64 % de 300. ¿Cuál fue el cumplimiento combinado?","56,0 %","64,0 %","40,0 %","48,0 %",A,"**A · Correcta**. Suma 32 y 192 acciones cumplidas y divide entre 400. La zona urbana pesa tres veces más.
+PGN44-M236,Análisis de gestión,Promedio ponderado,Intermedia,"En jornadas de orientación, la zona rural cumplió el 32 % de 100 acciones y la urbana el 64 % de 300. ¿Cuál fue el cumplimiento combinado?","56,00 %","64,00 %","40,00 %","48,00 %",A,"**A · Correcta**. Suma 32 y 192 acciones cumplidas y divide entre 400. La zona urbana pesa tres veces más.
 
 **B · Error de cálculo**. Excluye las acciones rurales.
 
@@ -1686,7 +1686,7 @@ PGN44-M241,Análisis de gestión,Cobertura,Intermedia,Para el programa de interv
 **C · Error de cálculo**. Mide contacto inicial, aunque falte completar la atención.
 
 **D · Error de cálculo**. Calcula la brecha pendiente en lugar de la cobertura.",Ejercicio metodológico original · Datos simulados. Fórmula y operaciones en la explicación.
-PGN44-M242,Análisis de gestión,Promedio ponderado,Intermedia,"En intervenciones en escuelas, la zona rural cumplió el 33 % de 100 acciones y la urbana el 66 % de 300. ¿Cuál fue el cumplimiento combinado?","66,0 %","49,5 %","41,2 %","57,8 %",D,"**A · Error de cálculo**. Excluye las acciones rurales.
+PGN44-M242,Análisis de gestión,Promedio ponderado,Intermedia,"En intervenciones en escuelas, la zona rural cumplió el 33 % de 100 acciones y la urbana el 66 % de 300. ¿Cuál fue el cumplimiento combinado?","66,00 %","49,50 %","41,25 %","57,75 %",D,"**A · Error de cálculo**. Excluye las acciones rurales.
 
 **B · Error de cálculo**. Da igual peso a dos metas de distinto tamaño.
 
@@ -1728,7 +1728,7 @@ PGN44-M247,Análisis de gestión,Cobertura,Intermedia,Para el programa de audito
 **C · Error de cálculo**. Calcula la brecha pendiente en lugar de la cobertura.
 
 **D · Correcta**. Divide las 74 atendidas por las 202 elegibles y multiplica por 100.",Ejercicio metodológico original · Datos simulados. Fórmula y operaciones en la explicación.
-PGN44-M248,Análisis de gestión,Promedio ponderado,Intermedia,"En auditorías de contratos, la zona rural cumplió el 34 % de 100 acciones y la urbana el 68 % de 300. ¿Cuál fue el cumplimiento combinado?","68,0 %","51,0 %","59,5 %","42,5 %",C,"**A · Error de cálculo**. Excluye las acciones rurales.
+PGN44-M248,Análisis de gestión,Promedio ponderado,Intermedia,"En auditorías de contratos, la zona rural cumplió el 34 % de 100 acciones y la urbana el 68 % de 300. ¿Cuál fue el cumplimiento combinado?","68,00 %","51,00 %","59,50 %","42,50 %",C,"**A · Error de cálculo**. Excluye las acciones rurales.
 
 **B · Error de cálculo**. Da igual peso a dos metas de distinto tamaño.
 
@@ -1770,7 +1770,7 @@ PGN44-M253,Análisis de gestión,Cobertura,Intermedia,Para el programa de mesas 
 **C · Error de cálculo**. Mide contacto inicial, aunque falte completar la atención.
 
 **D · Correcta**. Divide las 83 atendidas por las 223 elegibles y multiplica por 100.",Ejercicio metodológico original · Datos simulados. Fórmula y operaciones en la explicación.
-PGN44-M254,Análisis de gestión,Promedio ponderado,Intermedia,"En mesas territoriales, la zona rural cumplió el 35 % de 100 acciones y la urbana el 70 % de 300. ¿Cuál fue el cumplimiento combinado?","43,8 %","61,2 %","70,0 %","52,5 %",B,"**A · Error de cálculo**. Invierte los tamaños de los grupos.
+PGN44-M254,Análisis de gestión,Promedio ponderado,Intermedia,"En mesas territoriales, la zona rural cumplió el 35 % de 100 acciones y la urbana el 70 % de 300. ¿Cuál fue el cumplimiento combinado?","43,75 %","61,25 %","70,00 %","52,50 %",B,"**A · Error de cálculo**. Invierte los tamaños de los grupos.
 
 **B · Correcta**. Suma 35 y 210 acciones cumplidas y divide entre 400. La zona urbana pesa tres veces más.
 
@@ -1812,7 +1812,7 @@ PGN44-M259,Análisis de gestión,Cobertura,Intermedia,Para el programa de asesor
 **C · Error de cálculo**. Calcula la brecha pendiente en lugar de la cobertura.
 
 **D · Correcta**. Divide las 92 atendidas por las 244 elegibles y multiplica por 100.",Ejercicio metodológico original · Datos simulados. Fórmula y operaciones en la explicación.
-PGN44-M260,Análisis de gestión,Promedio ponderado,Intermedia,"En asesorías a veedurías, la zona rural cumplió el 36 % de 100 acciones y la urbana el 72 % de 300. ¿Cuál fue el cumplimiento combinado?","45,0 %","63,0 %","54,0 %","72,0 %",B,"**A · Error de cálculo**. Invierte los tamaños de los grupos.
+PGN44-M260,Análisis de gestión,Promedio ponderado,Intermedia,"En asesorías a veedurías, la zona rural cumplió el 36 % de 100 acciones y la urbana el 72 % de 300. ¿Cuál fue el cumplimiento combinado?","45,00 %","63,00 %","54,00 %","72,00 %",B,"**A · Error de cálculo**. Invierte los tamaños de los grupos.
 
 **B · Correcta**. Suma 36 y 216 acciones cumplidas y divide entre 400. La zona urbana pesa tres veces más.
 
@@ -1854,7 +1854,7 @@ PGN44-M265,Análisis de gestión,Cobertura,Intermedia,Para el programa de verifi
 **C · Correcta**. Divide las 101 atendidas por las 265 elegibles y multiplica por 100.
 
 **D · Error de cálculo**. Mide contacto inicial, aunque falte completar la atención.",Ejercicio metodológico original · Datos simulados. Fórmula y operaciones en la explicación.
-PGN44-M266,Análisis de gestión,Promedio ponderado,Intermedia,"En verificaciones de accesibilidad, la zona rural cumplió el 37 % de 100 acciones y la urbana el 74 % de 300. ¿Cuál fue el cumplimiento combinado?","46,2 %","55,5 %","74,0 %","64,8 %",D,"**A · Error de cálculo**. Invierte los tamaños de los grupos.
+PGN44-M266,Análisis de gestión,Promedio ponderado,Intermedia,"En verificaciones de accesibilidad, la zona rural cumplió el 37 % de 100 acciones y la urbana el 74 % de 300. ¿Cuál fue el cumplimiento combinado?","46,25 %","55,50 %","74,00 %","64,75 %",D,"**A · Error de cálculo**. Invierte los tamaños de los grupos.
 
 **B · Error de cálculo**. Da igual peso a dos metas de distinto tamaño.
 
@@ -1896,7 +1896,7 @@ PGN44-M271,Análisis de gestión,Cobertura,Intermedia,Para el programa de accion
 **C · Error de cálculo**. Calcula la brecha pendiente en lugar de la cobertura.
 
 **D · Correcta**. Divide las 110 atendidas por las 286 elegibles y multiplica por 100.",Ejercicio metodológico original · Datos simulados. Fórmula y operaciones en la explicación.
-PGN44-M272,Análisis de gestión,Promedio ponderado,Intermedia,"En acciones de saneamiento, la zona rural cumplió el 38 % de 100 acciones y la urbana el 76 % de 300. ¿Cuál fue el cumplimiento combinado?","76,0 %","66,5 %","47,5 %","57,0 %",B,"**A · Error de cálculo**. Excluye las acciones rurales.
+PGN44-M272,Análisis de gestión,Promedio ponderado,Intermedia,"En acciones de saneamiento, la zona rural cumplió el 38 % de 100 acciones y la urbana el 76 % de 300. ¿Cuál fue el cumplimiento combinado?","76,00 %","66,50 %","47,50 %","57,00 %",B,"**A · Error de cálculo**. Excluye las acciones rurales.
 
 **B · Correcta**. Suma 38 y 228 acciones cumplidas y divide entre 400. La zona urbana pesa tres veces más.
 
@@ -1938,7 +1938,7 @@ PGN44-M277,Análisis de gestión,Cobertura,Intermedia,Para el programa de inspec
 **C · Error de cálculo**. Calcula la brecha pendiente en lugar de la cobertura.
 
 **D · Correcta**. Divide las 119 atendidas por las 307 elegibles y multiplica por 100.",Ejercicio metodológico original · Datos simulados. Fórmula y operaciones en la explicación.
-PGN44-M278,Análisis de gestión,Promedio ponderado,Intermedia,"En inspecciones a acueductos, la zona rural cumplió el 39 % de 100 acciones y la urbana el 78 % de 300. ¿Cuál fue el cumplimiento combinado?","58,5 %","68,2 %","48,8 %","78,0 %",B,"**A · Error de cálculo**. Da igual peso a dos metas de distinto tamaño.
+PGN44-M278,Análisis de gestión,Promedio ponderado,Intermedia,"En inspecciones a acueductos, la zona rural cumplió el 39 % de 100 acciones y la urbana el 78 % de 300. ¿Cuál fue el cumplimiento combinado?","58,50 %","68,25 %","48,75 %","78,00 %",B,"**A · Error de cálculo**. Da igual peso a dos metas de distinto tamaño.
 
 **B · Correcta**. Suma 39 y 234 acciones cumplidas y divide entre 400. La zona urbana pesa tres veces más.
 
@@ -1980,7 +1980,7 @@ PGN44-M283,Análisis de gestión,Cobertura,Intermedia,Para el programa de visita
 **C · Error de cálculo**. Calcula la brecha pendiente en lugar de la cobertura.
 
 **D · Error de cálculo**. Mide contacto inicial, aunque falte completar la atención.",Ejercicio metodológico original · Datos simulados. Fórmula y operaciones en la explicación.
-PGN44-M284,Análisis de gestión,Promedio ponderado,Intermedia,"En visitas a centros de salud, la zona rural cumplió el 40 % de 100 acciones y la urbana el 80 % de 300. ¿Cuál fue el cumplimiento combinado?","80,0 %","70,0 %","60,0 %","50,0 %",B,"**A · Error de cálculo**. Excluye las acciones rurales.
+PGN44-M284,Análisis de gestión,Promedio ponderado,Intermedia,"En visitas a centros de salud, la zona rural cumplió el 40 % de 100 acciones y la urbana el 80 % de 300. ¿Cuál fue el cumplimiento combinado?","80,00 %","70,00 %","60,00 %","50,00 %",B,"**A · Error de cálculo**. Excluye las acciones rurales.
 
 **B · Correcta**. Suma 40 y 240 acciones cumplidas y divide entre 400. La zona urbana pesa tres veces más.
 
@@ -2022,7 +2022,7 @@ PGN44-M289,Análisis de gestión,Cobertura,Intermedia,Para el programa de activi
 **C · Error de cálculo**. Calcula la brecha pendiente en lugar de la cobertura.
 
 **D · Error de cálculo**. Mide contacto inicial, aunque falte completar la atención.",Ejercicio metodológico original · Datos simulados. Fórmula y operaciones en la explicación.
-PGN44-M290,Análisis de gestión,Promedio ponderado,Intermedia,"En actividades de formación, la zona rural cumplió el 41 % de 100 acciones y la urbana el 82 % de 300. ¿Cuál fue el cumplimiento combinado?","82,0 %","51,2 %","61,5 %","71,8 %",D,"**A · Error de cálculo**. Excluye las acciones rurales.
+PGN44-M290,Análisis de gestión,Promedio ponderado,Intermedia,"En actividades de formación, la zona rural cumplió el 41 % de 100 acciones y la urbana el 82 % de 300. ¿Cuál fue el cumplimiento combinado?","82,00 %","51,25 %","61,50 %","71,75 %",D,"**A · Error de cálculo**. Excluye las acciones rurales.
 
 **B · Error de cálculo**. Invierte los tamaños de los grupos.
 
@@ -2064,7 +2064,7 @@ PGN44-M295,Análisis de gestión,Cobertura,Intermedia,Para el programa de revisi
 **C · Correcta**. Divide las 146 atendidas por las 370 elegibles y multiplica por 100.
 
 **D · Error de cálculo**. Usa solo las contactadas como denominador.",Ejercicio metodológico original · Datos simulados. Fórmula y operaciones en la explicación.
-PGN44-M296,Análisis de gestión,Promedio ponderado,Intermedia,"En revisiones de expedientes, la zona rural cumplió el 42 % de 100 acciones y la urbana el 84 % de 300. ¿Cuál fue el cumplimiento combinado?","73,5 %","52,5 %","63,0 %","84,0 %",A,"**A · Correcta**. Suma 42 y 252 acciones cumplidas y divide entre 400. La zona urbana pesa tres veces más.
+PGN44-M296,Análisis de gestión,Promedio ponderado,Intermedia,"En revisiones de expedientes, la zona rural cumplió el 42 % de 100 acciones y la urbana el 84 % de 300. ¿Cuál fue el cumplimiento combinado?","73,50 %","52,50 %","63,00 %","84,00 %",A,"**A · Correcta**. Suma 42 y 252 acciones cumplidas y divide entre 400. La zona urbana pesa tres veces más.
 
 **B · Error de cálculo**. Invierte los tamaños de los grupos.
 

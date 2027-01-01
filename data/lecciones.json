@@ -1,0 +1,121 @@
+{
+  "Función preventiva PGN": [
+    "Reconocer el momento del riesgo y el límite de la intervención.",
+    "Ubica en una línea de tiempo la alerta, la posible afectación y las respuestas institucionales. Si el daño aún puede evitarse, examina la anticipación. Si ya existe, identifica cómo limitar sus efectos y recuperar derechos. La entidad vigilada conserva sus decisiones de gestión.",
+    "El operador del comedor anuncia que en ocho días suspenderá entregas. ¿Qué solicitarías hoy?",
+    "Pide a la autoridad responsable un plan verificable de continuidad, fechas y evidencia de suministros. La alerta permite anticiparse. Elegir al proveedor excedería la función preventiva.",
+    "Lectura sugerida · [Resolución PGN 132 de 2014 · art. 11](https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm)"
+  ],
+  "Derecho de petición": [
+    "Clasificar una solicitud según su contenido.",
+    "En la regla general identifica peticiones ordinarias, solicitudes de información o documentos y consultas sobre materias a cargo de la autoridad. Los términos respectivos son 15, 10 y 30 días hábiles, salvo régimen especial. Para un escrito mixto, separa sus componentes y verifica la competencia.",
+    "El asunto del correo dice «consulta», pero la persona pide copia de un contrato existente. ¿Cuál término revisarías?",
+    "Revisa el término documental de diez días hábiles. La persona solicita una copia disponible y no pide interpretar una norma. Comprueba si hay información protegida antes de entregar.",
+    "Lectura sugerida · [Ley 1755 de 2015 · arts. 14 y 21](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=65334)"
+  ],
+  "Procedimiento administrativo": [
+    "Elegir el recurso según el tipo de acto y la autoridad.",
+    "Primero determina si el acto decide de fondo o impide continuar. Revisa si hay norma especial. Como regla general, la reposición se presenta ante quien decidió y la apelación busca revisión del superior cuando procede. La queja responde al rechazo de la apelación.",
+    "La autoridad rechazó una apelación. ¿Qué mecanismo revisarías para discutir ese rechazo?",
+    "Consulta la queja ante el superior. Distingue el rechazo de la apelación del desacuerdo con el contenido del acto inicial. Comprueba plazos y requisitos antes de recomendarla.",
+    "Lectura sugerida · [CPACA · arts. 43 y 74 a 76](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=41249)"
+  ],
+  "Contratación estatal": [
+    "Distinguir modalidades de contrato por su objeto.",
+    "Identifica la obligación principal. Construir o mantener un inmueble puede corresponder a obra. Estudios especializados y labores de interventoría encajan en consultoría. Distingue el tipo contractual de la modalidad usada para seleccionar contratistas.",
+    "La entidad encarga exclusivamente la interventoría de un puente. ¿Se clasifica igual que la construcción del puente?",
+    "La interventoría corresponde a consultoría. El puente es el objeto vigilado, mientras la obligación contratada consiste en revisar su ejecución.",
+    "Lectura sugerida · [Ley 80 de 1993 · art. 32](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=304)"
+  ],
+  "Transparencia": [
+    "Decidir qué información se puede divulgar.",
+    "Parte de la publicidad. Identifica el fragmento protegido, la base legal y el daño que podría surgir de revelarlo. Cuando proceda, entrega una versión pública y justifica la parte omitida. Una etiqueta interna de confidencialidad es insuficiente.",
+    "Un informe de ejecución incluye datos clínicos de beneficiarios. ¿Qué harías con el resto del informe?",
+    "Revisa la protección de los datos personales, oculta solo lo indispensable y entrega el contenido público separable. Documenta el fundamento de cada restricción.",
+    "Lectura sugerida · [Ley 1712 de 2014 · arts. 18, 19, 21 y 28](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=56882)"
+  ],
+  "Control ciudadano": [
+    "Distinguir vigilancia ciudadana y autoridad decisoria.",
+    "Una veeduría puede pedir información, vigilar recursos y poner hallazgos en conocimiento de las autoridades. Para que la alerta sea comprobable registra lugar, fecha, compromiso, evidencia y entidad responsable. Diferencia la recomendación de la sanción.",
+    "Una veeduría detecta una obra inconclusa y anuncia una multa. ¿Cuál sería su aporte efectivo?",
+    "Contrastar las cantidades contratadas y ejecutadas, presentar la evidencia a la autoridad competente e informar a la comunidad. La veeduría carece de potestad para imponer esa multa.",
+    "Lectura sugerida · [Ley 850 de 2003 · arts. 15 y 16](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=10570)"
+  ],
+  "Análisis de gestión": [
+    "Calcular indicadores y explicar lo que permiten concluir.",
+    "Define primero la unidad, la población elegible y el periodo. Para cobertura divide personas atendidas únicas por elegibles. Al agregar territorios suma numeradores y denominadores antes de dividir. Explica los faltantes y evita atribuir causalidad a un cambio descriptivo.",
+    "Una vereda atendió 9 de 10 hogares y otra 30 de 90. ¿Cuál es la cobertura conjunta?",
+    "Son 39 hogares de 100, es decir, 39 %. Promediar las tasas de las dos veredas daría el mismo peso a grupos de tamaño desigual.",
+    "Lectura sugerida · [Marco de evaluación de gestión · Constitución, art. 343](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4125)"
+  ],
+  "Vigilancia contractual": [
+    "Distinguir una alerta preventiva de la administración del contrato.",
+    "Identifica etapa contractual, recursos, riesgo y población afectada. Pide documentos que permitan contrastar la alerta. El seguimiento de la PGN debe respetar la autonomía de la entidad contratante y evitar la coadministración.",
+    "Una alcaldía pide al asesor de la PGN que apruebe previamente su pliego. ¿Cómo delimitar la actuación?",
+    "Documenta el riesgo que requiere vigilancia y solicita las aclaraciones pertinentes. Aprobar el pliego trasladaría al órgano de control una decisión de la entidad contratante.",
+    "Lectura sugerida · [Constitución · art. 277 y Resolución PGN 108 de 2025 en Guía y fuentes](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4125)"
+  ],
+  "Derechos étnicos": [
+    "Identificar una posible afectación directa y la representación adecuada.",
+    "Describe cómo la medida afecta de manera específica a la comunidad. Examina territorio, prácticas culturales, medios de vida y autoridades representativas. La consulta de buena fe requiere oportunidad real para incidir en la medida.",
+    "Una obra altera el acceso a un sitio ceremonial. Ya hubo una reunión abierta con el vecindario. ¿Qué falta comprobar?",
+    "Verifica la afectación directa y el procedimiento con las instituciones representativas de la comunidad. La asistencia a una reunión general no demuestra que se haya realizado la consulta exigible.",
+    "Lectura sugerida · [Convenio 169 de la OIT · arts. 6 y 7](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=37032)"
+  ],
+  "Servicios públicos": [
+    "Separar la reclamación sobre la factura del recurso contra una decisión.",
+    "Registra la fecha de expedición de la factura, la reclamación y el conocimiento de la respuesta. La regla de antigüedad de cinco meses para reclamar facturas y el término de cinco días para recurrir la decisión sobre facturación tienen puntos de partida distintos.",
+    "Ayer se conoció la respuesta sobre una factura de hace dos meses. ¿Desde qué hecho se analiza el término para recurrir?",
+    "Desde el conocimiento de la decisión sobre la reclamación. La fecha de la factura permite analizar la oportunidad de la reclamación inicial.",
+    "Lectura sugerida · [Ley 142 de 1994 · art. 154](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=2752)"
+  ],
+  "Gestión territorial e inclusión": [
+    "Detectar barreras antes de interpretar la participación.",
+    "Separa convocatoria, acceso, uso de la palabra e incidencia. En cada etapa pregunta quién queda fuera y qué registro permitiría comprobarlo. Un ajuste debe responder a la barrera observada y poder evaluarse después.",
+    "Una consulta tuvo 500 asistentes pero ninguna intervención rural. ¿Qué comprobarías antes de afirmar que faltó interés?",
+    "Revisa canales, horarios, movilidad y turnos por territorio. Contrasta la participación después de introducir un ajuste. El total de asistentes oculta diferencias entre grupos.",
+    "Lectura sugerida · [Constitución · arts. 13, 40 y 270](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4125)"
+  ],
+  "Evaluación de proyectos": [
+    "Diferenciar recursos, actividades, productos y resultados.",
+    "Reconstruye la cadena del proyecto. El dinero financia actividades, estas generan bienes o servicios y se espera que cambien condiciones de vida. Para estudiar impacto, pregunta qué habría ocurrido sin la intervención. Una comparación antes y después puede confundir efectos concurrentes.",
+    "Un curso graduó a 80 jóvenes. ¿Puede afirmarse que aumentó el empleo?",
+    "Graduación es un producto. Sigue el empleo de los inscritos incluidos quienes abandonaron, documenta su punto de partida y busca un grupo comparable si se pretende atribuir el efecto.",
+    "Lectura sugerida · [Constitución · arts. 209 y 343](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4125)"
+  ],
+  "Ambiente y biodiversidad": [
+    "Construir una alerta que distinga daño, riesgo y posible causa.",
+    "Ubica la fuente, la vía de exposición y el receptor. Ante peligro de daño grave e irreversible, la incertidumbre científica no justifica por sí sola aplazar medidas eficaces. Distingue la participación en el trámite de la audiencia pública y revisa los requisitos de cada mecanismo.",
+    "Hay peces muertos cerca de dos descargas. ¿Cómo orientarías la verificación sin anticipar responsabilidades?",
+    "Pide medidas oportunas a la autoridad competente y compara muestras antes y después de cada descarga con hora y caudal. La proximidad orienta la investigación, pero por sí sola no identifica al causante.",
+    "Lectura sugerida · [Ley 99 de 1993 · arts. 1, 69 y 72](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=297)"
+  ],
+  "Minería y energía": [
+    "Revisar la correspondencia entre autorización y operación.",
+    "Organiza el expediente por fase, fecha, área y autoridad. En minería contrasta título y registro con el instrumento ambiental aplicable. En energía examina la escala temporal de los datos. El promedio anual puede ocultar afectaciones por hora.",
+    "Una empresa exhibe una concesión inscrita al iniciar explotación. ¿Qué otra comprobación harías?",
+    "Verifica el instrumento ambiental requerido, el área y las condiciones autorizadas. Distingue la existencia del título de la habilitación ambiental para esa actividad específica.",
+    "Lectura sugerida · [Ley 685 de 2001 · arts. 14 y 205](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=9202)"
+  ],
+  "Restitución de tierras y víctimas": [
+    "Reconstruir la relación entre persona, territorio y conflicto.",
+    "Ordena la fecha del hecho, vínculo jurídico o material, circunstancias de la pérdida y relación con el conflicto. Distingue abandono forzado y despojo. La etapa administrativa de registro y el proceso judicial cumplen funciones diferentes. Revisa los regímenes especiales aplicables.",
+    "Una familia desplazada mantiene las escrituras pero perdió acceso al terreno. ¿Qué hipótesis merece examen?",
+    "Investiga abandono forzado. La imposibilidad de administrar o explotar la parcela puede existir aunque la familia conserve los documentos. Identifica hechos, fechas, nexo con el conflicto y pruebas antes de concluir.",
+    "Lectura sugerida · [Ley 1448 de 2011 · arts. 72 a 79](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=43043)"
+  ],
+  "Cambio climático y desarrollo rural": [
+    "Vincular cada medida con un indicador y una población.",
+    "Mitigar implica reducir emisiones o fortalecer sumideros. Adaptarse implica ajustar sistemas frente a efectos climáticos. Identifica amenaza, exposición y vulnerabilidad. Revisa si la solución cambia el riesgo para otras comunidades o excluye a pequeños productores.",
+    "Un proyecto combina paneles solares y almacenamiento de agua para sequías. ¿Qué indicadores usarías?",
+    "Estima emisiones evitadas respecto de la energía sustituida y días de abastecimiento durante sequías comparables. Analiza los resultados por tamaño del predio y ubicación.",
+    "Lectura sugerida · [Ley 1931 de 2018 · arts. 3 y 8](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=87765)"
+  ],
+  "Intervención y garantías": [
+    "Elegir la vía según interés protegido, urgencia y competencia.",
+    "Separa vigilancia preventiva e intervención procesal. En un expediente identifica la autoridad, el derecho en riesgo y el fundamento de la actuación. Para protección colectiva estudia la acción popular. Para tutela revisa afectación fundamental y subsidiariedad. En conciliación verifica materia, atribución y voluntad de las partes.",
+    "Una comunidad quiere proteger una quebrada y una familia afronta un riesgo inmediato para su vida. ¿Es suficiente una única caracterización?",
+    "Analiza la dimensión colectiva y la amenaza individual de forma diferenciada. Valora las vías disponibles y su eficacia en cada situación. La PGN debe justificar la necesidad de intervenir dentro de su competencia.",
+    "Lectura sugerida · [Constitución · arts. 29, 86, 88 y 277](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4125)"
+  ]
+}

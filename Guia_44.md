@@ -1,9 +1,18 @@
 # Asesor 1AS-19 · Convocatoria 44-2026
-Versión 3 · 1 de enero de 2027 · Ficha revisada el 27 de diciembre de 2026 · Preparación independiente
+
+## Novedades de la edición 5
+
+En **Formación** puedes descargar el cuaderno y elegir entre 15 módulos comunes y 12 temas de aplicación. La evaluación de cada módulo usa el mismo banco que la práctica. Para evitar recordar la solución, intenta primero la evaluación y revisa tus errores al final. El diagnóstico común contiene una pregunta por módulo. El aplicado contiene dos por tema.
+
+En **Comportamentales** hay siete situaciones basadas en las competencias de esta convocatoria. Las respuestas explican criterios de estudio. No predicen una puntuación oficial.
+
+El [portal de guías del concurso](https://meritoconstruyendoexcelencia.com.co/#/convocatorias/guias-tutoriales) es la referencia para contrastar novedades. Las fichas de los empleos orientan esta selección, que no cubre todo el programa ni confirma ejes de examen. Los resultados de los simulacros son porcentajes de práctica.
+
+Versión 5 · 1 de enero de 2027 · Ficha revisada el 27 de diciembre de 2026 · Preparación independiente
 
 ## Cómo usar este primer bloque
 
-Empieza con el diagnóstico de veinte casos, dos por tema. Resuélvelo sin consultar las lecturas. Después, revisa cada error con tres preguntas. ¿Qué hecho cambia la respuesta? ¿Quién tiene competencia? ¿Qué norma permite esa actuación? Al día siguiente repite los errores. Vuelve al simulacro con preguntas mezcladas al final de la semana. Esta secuencia es una propuesta de estudio.
+Empieza con el diagnóstico de 24 preguntas, dos por tema. Resuélvelo sin consultar las lecturas. Después, revisa cada error con tres preguntas. ¿Qué hecho cambia la respuesta? ¿Quién tiene competencia? ¿Qué norma permite esa actuación? Al día siguiente repite los errores. Vuelve al simulacro con preguntas mezcladas al final de la semana. Esta secuencia es una propuesta de estudio.
 
 ## Qué exige el cargo
 
@@ -23,7 +32,9 @@ La [Universidad de Antioquia](https://www.procuraduria.gov.co/procuraduria/concu
 
 La [cartilla de 2015](https://www.procuraduria.gov.co/portal/media/docs/381%20cartilla_orientacion.pdf) incluye ejemplos de respuesta única y análisis de relaciones para procuradores judiciales. Úsala para practicar cómo identificar la regla que resuelve un caso. Correspondía a otros cargos y a otro proceso.
 
-## Diez sesiones de estudio
+## Diez sesiones de estudio y dos talleres
+
+En Formación → 12 temas de aplicación también encontrarás diez situaciones de inclusión territorial y diez de evaluación de proyectos, con cinco preguntas por situación.
 
 ### 1. Función preventiva · 46 casos
 Funciones 1 a 3, 6, 7 y 12. Consulta la [Resolución 132 de 2014](https://apps.procuraduria.gov.co/normograma/compilacion/docs/resolucion_procuraduria_0132_2014.htm), arts. 3 a 11, 13, 15, 17, 24 y 26.
@@ -76,12 +87,12 @@ Practica con datos simulados. Cada una de seis operaciones aparece en doce conte
 
 ## Cobertura pendiente
 
-La ficha enumera conocimientos esenciales. La distribución de preguntas entre ellos sigue por verificar. Esta edición solo cubre aspectos seleccionados de los diez temas anteriores.
+La ficha enumera conocimientos esenciales. La distribución de preguntas entre ellos sigue por verificar. Esta edición cubre temas seleccionados e incluye talleres de evaluación de proyectos e inclusión.
 
-- **Derecho y garantías**. Faltan constitucional, civil, penal, administrativo general, derechos humanos, DIH, conciliación y responsabilidad patrimonial. Inicia con la Constitución, arts. 6, 23, 29, 90, 118, 209 y 275 a 278, y contrasta las competencias con el [Decreto Ley 262 de 2000](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=40618). Para revocación estudia el [CPACA](https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?197=&i=41249), art. 93.
-- **Gestión pública**. Faltan planeación estratégica, evaluación de proyectos, gestión territorial, políticas y finanzas públicas. Para el componente territorial empieza por la Ley 152 de 1994, arts. 31 a 44. Para contratación general, amplía con las leyes 80 de 1993 y 1150 de 2007.
+- **Derecho y garantías**. Los módulos ofrecen una introducción a garantías, derecho administrativo, derechos humanos y DIH. Faltan unidades completas sobre derecho civil y penal, conciliación y responsabilidad patrimonial. Inicia con la Constitución, arts. 6, 23, 29, 90, 118, 209 y 275 a 278, y contrasta las competencias con el [Decreto Ley 262 de 2000](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=40618). Para revocación estudia el [CPACA](https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?197=&i=41249), art. 93.
+- **Gestión pública**. Conviene ampliar planeación, gestión territorial, políticas y finanzas públicas. Para el componente territorial empieza por la Ley 152 de 1994, arts. 31 a 44. Para contratación general, amplía con las leyes 80 de 1993 y 1150 de 2007.
 - **Gestión social y área disciplinar**. Profundiza en inclusión con la [Ley 1618 de 2013](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=52081). Como práctica para sociología, revisa sesgos de selección, inferencia y construcción de indicadores. Estos ejemplos disciplinares son sugerencias.
-- **Núcleo común**. Quedan ofimática, redacción institucional, organización de la PGN, gestión documental, sistemas de gestión, funcionamiento del Estado y atención al usuario más allá del derecho de petición.
+- **Núcleo común**. En Formación encontrarás introducciones a ofimática, redacción institucional, organización de la PGN, gestión documental, sistemas de gestión, funcionamiento del Estado y atención al usuario más allá del derecho de petición.
 
 ## Comportamentales
 

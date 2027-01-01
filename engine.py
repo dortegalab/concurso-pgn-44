@@ -177,6 +177,25 @@ def choose(questions, count, mode, attempts, seed=None):
                 return (1, 0.0)
             return (0 if not s["latest_correct"] else 2, s["correct"]/s["total"])
         pool.sort(key=key)
+    if mode=="Simulacro":
+        # Interleave topics, prioritizing different cases and sets of alternatives.
+        groups=defaultdict(list)
+        for q in pool:
+            groups[q["tema"]].append(q)
+        ordered=[]
+        while groups:
+            for topic in list(groups):
+                ordered.append(groups[topic].pop())
+                if not groups[topic]:
+                    del groups[topic]
+        seen=set()
+        distinct,extra=[],[]
+        for q in ordered:
+            key=(q["id"].rsplit("-",1)[0] if q["id"].startswith("C") else
+                 tuple(sorted(q["opcion_"+letter] for letter in "abcd")))
+            (extra if key in seen else distinct).append(q)
+            seen.add(key)
+        pool=distinct+extra
     return pool[:count]
 
 

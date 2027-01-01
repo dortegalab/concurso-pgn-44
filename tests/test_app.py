@@ -14,9 +14,9 @@ class InterfaceTests(unittest.TestCase):
             root = Path(__file__).resolve().parents[1]
             # AppTest uses the imported engine module; run in separate process
             # for storage isolation.
-            for name in ["app.py","engine.py","Guia_44.md"]:
+            for name in ["app.py","engine.py","Guia_44.md","Guia_142.md"]:
                 shutil.copy(root/name, Path(path)/name)
-            (Path(path)/"data").mkdir()
+            shutil.copytree(root/"data", Path(path)/"data", ignore=shutil.ignore_patterns("*.sqlite*"))
             shutil.copy(root/"data"/"banco44.csv", Path(path)/"data"/"banco44.csv")
             code = '''
 from streamlit.testing.v1 import AppTest
@@ -39,12 +39,12 @@ for page in ("Mi progreso", "Banco de preguntas", "Respaldos", "Guía y fuentes"
     assert not a.exception, a.exception
 other=AppTest.from_file("app.py", default_timeout=15).run()
 assert not other.session_state["runs"] and len(a.session_state["runs"])==1
-assert other.metric[0].value=="300"
+assert other.metric[0].value=="452"
 other.radio(key="page").set_value("Banco de preguntas").run()
 assert not other.get("file_uploader")
 next(b for b in a.button if "Iniciar diagnóstico" in b.label).click().run()
 from collections import Counter
-assert list(Counter(q["tema"] for q in a.session_state["quiz"]["questions"]).values()) == [2]*10
+assert list(Counter(q["tema"] for q in a.session_state["quiz"]["questions"]).values()) == [2]*12
 next(b for b in a.button if b.label=="Finalizar ejercicio").click().run()
 assert not a.exception and len(a.dataframe)==1
 next(b for b in a.button if b.label=="Preparar otro ejercicio").click().run()
